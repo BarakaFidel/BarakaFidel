@@ -43,7 +43,7 @@ This repo shows my labs and investigations, with the evidence and my reasoning. 
 
 - `MSN-01` **[Portfolio](https://github.com/BarakaFidel/Portfolio)** · Hands-on Windows Server and Azure labs: Active Directory, Group Policy, backups, monitoring, and a secure two-tier Azure network with NSG isolation. Built during my Cert IV in Cyber Security.  
 
-- `MSN-01` **[Game](https://github.com/BarakaFidel/HelpDesk-Hero.git)**
+- `MSN-01` **[Game](https://github.com/BarakaFidel/HelpDesk-Hero.git)** . A help desk game I built for Swan River Logistics (fictional 🇦🇺). Resolve tickets, manage AD users and groups, and respond to SIEM alerts.
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/singularity-end-dark.svg">
